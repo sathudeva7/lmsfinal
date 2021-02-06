@@ -4,12 +4,11 @@
   "description": "lms",
   "main": "server.js",
   "scripts": {
-    "start": "concurrently \"react-scripts start\" \"nodemon server/server.js\"",
-    "build":"react-scripts build && move build server",
+    "start": "node init && concurrently \"react-scripts start\" \"nodemon server/server.js\"",
+    "build": "node init && react-scripts build && move build server",
     "test": "node server.js",
     "server": "nodemon server.js"
   },
-  
   "author": "",
   "license": "ISC",
   "dependencies": {
